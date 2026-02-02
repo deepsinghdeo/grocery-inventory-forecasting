@@ -1,0 +1,11 @@
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont;
+  background: linear-gradient(
+    180deg,
+    #ffffff 0%,
+    #f5f7fa 60%,
+    #eef2f7 100%
+  );
+  color: #0f172a;
+}

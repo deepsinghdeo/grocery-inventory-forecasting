@@ -1,0 +1,3 @@
+frontend/inventory-ui/node_modules
+.venv
+backend/venv
